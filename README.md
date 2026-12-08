@@ -34,6 +34,7 @@
 | 24-sum-even-odd | Checks if a sum is even or odd |
 | 25-string-input | String input and output |
 | 26-masked-input | Masked name and reg number input |
+| 27-parking-system | Course project: vehicle entry, exit and parking charges for 5 slots |
 
 ## How to run
 
